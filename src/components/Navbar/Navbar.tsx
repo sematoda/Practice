@@ -19,8 +19,9 @@ const Navbar = () => {
     ]
   return (
     <div className="flex justify-between items-center pt-7 px-20 font-bold max-md:flex max-md:justify-between max-md:px-4">
-        <Link href='/'>
-            <img src="/assets/images/logo.png" alt="" />
+        <Link href='/' className="text-[#008EEF] text-2xl">
+        LEARNING HUB
+            {/* <img src="/assets/images/logo.png" alt="" /> */}
         </Link>
         <div className="max-md:bg-white max-md:z-50 max-md:opacity-100 flex text-[17px] gap-8 max-md:fixed max-md:bottom-0 max-md:justify-between max-md:left-0 max-md:right-0 max-md:p-4 max-md:text-[#9CABB5] max-md:shadow-2xl max-md:shadow-[#008EEF]">
             {navLink.map((item, index) => {

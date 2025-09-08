@@ -8,8 +8,8 @@ import { StoreProvider } from "@/src/store/StoreProvider";
 
 
 export const metadata: Metadata = {
-  title: "Enum",
-  description: "Moscarce intern exams",
+  title: "Hub",
+  description: "Learning",
 };
 
 export default function RootLayout({
